@@ -40,9 +40,9 @@ _Kwadrat - Chodzisz w Kwadracie i Kopiesz Do Góry_
 
 **Pozycja Kursora - Ustawiasz Pozycje Kursora w Minecraft**
 
-**Start - Zacznij Kopanie**
+**Start - Zacznij Kopanie Skrót Na Klawce F7**
 
-**Stop - Przerwij Kopanie**
+**Stop - Przerwij Kopanie Skrót Na Klawce F8**
 
 **Zapisz - Zapisuje twój Config**
 
